@@ -1,0 +1,7 @@
+{
+  "name": "CholoJai - Local Transport Guide",
+  "description": "A community-driven transport and route guide platform focused on local commuting with a clean, Bangla-friendly interface.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
